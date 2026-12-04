@@ -1,0 +1,5 @@
+2026-01-09 13:54:15,668, MainLogger, INFO, [32m13:54:15 [34m[INFO][0m Config file backed up successfully.
+2026-01-09 13:54:15,736, MainLogger, INFO, [32m13:54:15 [34m[INFO][0m [Lidar] Stopping LIDAR...
+4946.565	Starting main program interfaces.
+2026-01-09 13:54:15,915, MainLogger, INFO, [32m13:54:15 [34m[INFO][0m Camera initialization successful
+2026-01-09 13:54:16,173, MainLogger, INFO, [32m13:54:16 [34m[INFO][0m [Lidar] Stopped.

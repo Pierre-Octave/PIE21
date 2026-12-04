@@ -1,0 +1,9 @@
+2026-01-09 13:49:01,081, MainLogger, INFO, [32m13:49:01 [34m[INFO][0m Config file backed up successfully.
+2026-01-09 13:49:01,151, MainLogger, INFO, [32m13:49:01 [34m[INFO][0m [Lidar] LIDAR started.
+4513.823	Starting main program interfaces.
+2026-01-09 13:49:01,327, MainLogger, INFO, [32m13:49:01 [34m[INFO][0m Camera initialization successful
+2026-01-09 13:51:15,307, MainLogger, INFO, [32m13:51:15 [34m[INFO][0m [LidarReader] Stopping...
+2026-01-09 13:51:15,307, MainLogger, INFO, [32m13:51:15 [34m[INFO][0m [Lidar] KeyboardInterrupt detected. Stopping...
+2026-01-09 13:51:15,307, MainLogger, INFO, [32m13:51:15 [34m[INFO][0m [Lidar] Stopping LIDAR...
+2026-01-09 13:51:16,877, MainLogger, INFO, [32m13:51:16 [34m[INFO][0m [Lidar] Stopped.
+2026-01-09 13:51:16,883, MainLogger, INFO, [32m13:51:16 [34m[INFO][0m [LidarReader] All processes stopped.

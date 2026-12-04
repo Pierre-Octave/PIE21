@@ -1,0 +1,322 @@
+4658.980	Found PWM chip: /sys/class/pwm/pwmchip0
+4659.318	Wrote '1' to '/sys/class/pwm/pwmchip0/export'
+4659.566	Permission denied: /sys/class/pwm/pwmchip0/pwm1/period
+4659.625	Permission error (1/5), retrying...
+4759.874	Wrote '20000000' to '/sys/class/pwm/pwmchip0/pwm1/period'
+4760.014	PWM initialized on /sys/class/pwm/pwmchip0/pwm1 with frequency 50.0 Hz
+4760.084	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+4760.146	Duty cycle set to: 7.5% (active=1500000)
+4760.193	Wrote '1' to '/sys/class/pwm/pwmchip0/pwm1/enable'
+4760.258	PWM started with duty cycle: 7.5%
+4760.702	Found PWM chip: /sys/class/pwm/pwmchip0
+4760.794	Wrote '0' to '/sys/class/pwm/pwmchip0/export'
+4761.041	Permission denied: /sys/class/pwm/pwmchip0/pwm0/period
+4761.097	Permission error (1/5), retrying...
+4861.281	Wrote '20000000' to '/sys/class/pwm/pwmchip0/pwm0/period'
+4861.418	PWM initialized on /sys/class/pwm/pwmchip0/pwm0 with frequency 50.0 Hz
+4861.484	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+4861.535	Duty cycle set to: 7.5% (active=1500000)
+4861.577	Wrote '1' to '/sys/class/pwm/pwmchip0/pwm0/enable'
+4861.637	PWM started with duty cycle: 7.5%
+16673.915	Wrote '1694800' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+16674.136	Duty cycle set to: 8.474% (active=1694800)
+16674.390	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+16674.491	Duty cycle set to: 8.166666666666666% (active=1633333)
+16728.183	Wrote '1720000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+16728.336	Duty cycle set to: 8.6% (active=1720000)
+16728.486	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+16728.536	Duty cycle set to: 8.166666666666666% (active=1633333)
+16783.648	Wrote '1720000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+16783.869	Duty cycle set to: 8.6% (active=1720000)
+16784.051	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+16784.104	Duty cycle set to: 8.166666666666666% (active=1633333)
+16838.864	Wrote '1720000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+16839.100	Duty cycle set to: 8.6% (active=1720000)
+16839.346	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+16839.421	Duty cycle set to: 8.166666666666666% (active=1633333)
+16892.908	Wrote '1720000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+16893.229	Duty cycle set to: 8.6% (active=1720000)
+16893.537	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+16893.668	Duty cycle set to: 8.166666666666666% (active=1633333)
+16947.351	Wrote '1720000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+16947.564	Duty cycle set to: 8.6% (active=1720000)
+16947.717	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+16947.764	Duty cycle set to: 8.166666666666666% (active=1633333)
+17000.172	Wrote '1720000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17000.377	Duty cycle set to: 8.6% (active=1720000)
+17000.567	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17000.617	Duty cycle set to: 8.166666666666666% (active=1633333)
+17053.060	Wrote '1720000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17053.190	Duty cycle set to: 8.6% (active=1720000)
+17053.310	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17053.352	Duty cycle set to: 8.166666666666666% (active=1633333)
+17105.793	Wrote '1720000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17105.994	Duty cycle set to: 8.6% (active=1720000)
+17106.172	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17106.217	Duty cycle set to: 8.166666666666666% (active=1633333)
+17161.635	Wrote '1720000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17161.848	Duty cycle set to: 8.6% (active=1720000)
+17162.015	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17162.067	Duty cycle set to: 8.166666666666666% (active=1633333)
+17216.563	Wrote '1720000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17216.698	Duty cycle set to: 8.6% (active=1720000)
+17216.813	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17216.852	Duty cycle set to: 8.166666666666666% (active=1633333)
+17269.675	Wrote '1720000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17269.873	Duty cycle set to: 8.6% (active=1720000)
+17270.032	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17270.081	Duty cycle set to: 8.166666666666666% (active=1633333)
+17322.958	Wrote '1702000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17323.492	Duty cycle set to: 8.51% (active=1702000)
+17323.641	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17323.684	Duty cycle set to: 8.166666666666666% (active=1633333)
+17376.793	Wrote '1684000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17376.943	Duty cycle set to: 8.42% (active=1684000)
+17377.061	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17377.102	Duty cycle set to: 8.166666666666666% (active=1633333)
+17429.993	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17430.233	Duty cycle set to: 8.1824% (active=1636480)
+17430.382	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17430.425	Duty cycle set to: 8.166666666666666% (active=1633333)
+17484.825	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17485.045	Duty cycle set to: 8.1824% (active=1636480)
+17485.243	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17485.307	Duty cycle set to: 8.166666666666666% (active=1633333)
+17538.913	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17539.298	Duty cycle set to: 8.1824% (active=1636480)
+17539.555	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17539.624	Duty cycle set to: 8.166666666666666% (active=1633333)
+17592.504	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17592.721	Duty cycle set to: 8.1824% (active=1636480)
+17592.900	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17592.945	Duty cycle set to: 8.166666666666666% (active=1633333)
+17646.625	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17647.128	Duty cycle set to: 8.1824% (active=1636480)
+17647.644	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17647.715	Duty cycle set to: 8.166666666666666% (active=1633333)
+17703.435	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17703.612	Duty cycle set to: 8.1824% (active=1636480)
+17703.729	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17703.766	Duty cycle set to: 8.166666666666666% (active=1633333)
+17757.576	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17757.719	Duty cycle set to: 8.1824% (active=1636480)
+17757.936	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17758.018	Duty cycle set to: 8.166666666666666% (active=1633333)
+17813.134	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17813.356	Duty cycle set to: 8.1824% (active=1636480)
+17813.490	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17813.535	Duty cycle set to: 8.166666666666666% (active=1633333)
+17867.248	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17868.575	Duty cycle set to: 8.1824% (active=1636480)
+17868.786	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17868.833	Duty cycle set to: 8.166666666666666% (active=1633333)
+17923.902	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17924.168	Duty cycle set to: 8.1824% (active=1636480)
+17924.378	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17924.460	Duty cycle set to: 8.166666666666666% (active=1633333)
+17978.150	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+17978.319	Duty cycle set to: 8.1824% (active=1636480)
+17978.561	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+17978.612	Duty cycle set to: 8.166666666666666% (active=1633333)
+18031.588	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+18032.021	Duty cycle set to: 8.1824% (active=1636480)
+18032.333	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+18032.414	Duty cycle set to: 8.166666666666666% (active=1633333)
+18086.662	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+18087.162	Duty cycle set to: 8.1824% (active=1636480)
+18087.561	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+18087.629	Duty cycle set to: 8.166666666666666% (active=1633333)
+18140.562	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+18140.886	Duty cycle set to: 8.1824% (active=1636480)
+18141.207	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+18141.327	Duty cycle set to: 8.166666666666666% (active=1633333)
+18195.564	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+18196.100	Duty cycle set to: 8.1824% (active=1636480)
+18196.453	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+18196.578	Duty cycle set to: 8.166666666666666% (active=1633333)
+18250.210	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+18250.691	Duty cycle set to: 8.1824% (active=1636480)
+18251.551	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+18251.777	Duty cycle set to: 8.166666666666666% (active=1633333)
+18305.910	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+18306.038	Duty cycle set to: 8.1824% (active=1636480)
+18306.173	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+18306.213	Duty cycle set to: 8.166666666666666% (active=1633333)
+18359.211	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+18359.450	Duty cycle set to: 8.1824% (active=1636480)
+18359.668	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+18359.743	Duty cycle set to: 8.166666666666666% (active=1633333)
+18413.504	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+18413.913	Duty cycle set to: 8.1824% (active=1636480)
+18414.221	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+18414.382	Duty cycle set to: 8.166666666666666% (active=1633333)
+18467.942	Wrote '1959999' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+18468.100	Duty cycle set to: 9.799999999999999% (active=1959999)
+18468.253	Wrote '1400000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+18468.315	Duty cycle set to: 7.0% (active=1400000)
+18498.523	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+18498.655	Duty cycle set to: 7.5% (active=1500000)
+18530.163	Wrote '1250000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+18530.258	Duty cycle set to: 6.25% (active=1250000)
+20034.620	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20034.754	Duty cycle set to: 7.5% (active=1500000)
+20135.043	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20135.110	Duty cycle set to: 7.5% (active=1500000)
+20135.192	Wrote '760000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20135.235	Duty cycle set to: 3.8000000000000003% (active=760000)
+20135.314	Wrote '1616666' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20135.354	Duty cycle set to: 8.083333333333334% (active=1616666)
+20237.460	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20237.658	Duty cycle set to: 8.1824% (active=1636480)
+20237.787	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20237.831	Duty cycle set to: 8.166666666666666% (active=1633333)
+20291.431	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20291.642	Duty cycle set to: 8.1824% (active=1636480)
+20291.782	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20291.827	Duty cycle set to: 8.166666666666666% (active=1633333)
+20345.196	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20345.643	Duty cycle set to: 8.1824% (active=1636480)
+20345.873	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20345.961	Duty cycle set to: 8.166666666666666% (active=1633333)
+20399.497	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20399.678	Duty cycle set to: 8.1824% (active=1636480)
+20399.890	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20399.953	Duty cycle set to: 8.166666666666666% (active=1633333)
+20455.563	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20455.932	Duty cycle set to: 8.1824% (active=1636480)
+20456.194	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20456.236	Duty cycle set to: 8.166666666666666% (active=1633333)
+20509.410	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20509.655	Duty cycle set to: 8.1824% (active=1636480)
+20509.811	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20509.859	Duty cycle set to: 8.166666666666666% (active=1633333)
+20562.713	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20562.925	Duty cycle set to: 8.1824% (active=1636480)
+20563.077	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20563.127	Duty cycle set to: 8.166666666666666% (active=1633333)
+20615.638	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20615.822	Duty cycle set to: 8.1824% (active=1636480)
+20615.939	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20615.976	Duty cycle set to: 8.166666666666666% (active=1633333)
+20668.603	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20668.831	Duty cycle set to: 8.1824% (active=1636480)
+20669.039	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20669.100	Duty cycle set to: 8.166666666666666% (active=1633333)
+20722.339	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20722.754	Duty cycle set to: 8.1824% (active=1636480)
+20722.963	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20723.034	Duty cycle set to: 8.166666666666666% (active=1633333)
+20775.701	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20775.913	Duty cycle set to: 8.1824% (active=1636480)
+20776.087	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20776.136	Duty cycle set to: 8.166666666666666% (active=1633333)
+20828.803	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20828.994	Duty cycle set to: 8.1824% (active=1636480)
+20829.111	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20829.164	Duty cycle set to: 8.166666666666666% (active=1633333)
+20881.728	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20881.948	Duty cycle set to: 8.1824% (active=1636480)
+20882.107	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20882.150	Duty cycle set to: 8.166666666666666% (active=1633333)
+20934.732	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20934.912	Duty cycle set to: 8.1824% (active=1636480)
+20935.109	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20935.151	Duty cycle set to: 8.166666666666666% (active=1633333)
+20988.054	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+20988.355	Duty cycle set to: 8.1824% (active=1636480)
+20988.474	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+20988.512	Duty cycle set to: 8.166666666666666% (active=1633333)
+21043.412	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21043.600	Duty cycle set to: 8.1824% (active=1636480)
+21043.726	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21043.764	Duty cycle set to: 8.166666666666666% (active=1633333)
+21097.497	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21097.632	Duty cycle set to: 8.1824% (active=1636480)
+21097.741	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21097.777	Duty cycle set to: 8.166666666666666% (active=1633333)
+21151.004	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21151.217	Duty cycle set to: 8.1824% (active=1636480)
+21151.371	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21151.413	Duty cycle set to: 8.166666666666666% (active=1633333)
+21205.662	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21205.893	Duty cycle set to: 8.1824% (active=1636480)
+21206.047	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21206.090	Duty cycle set to: 8.166666666666666% (active=1633333)
+21259.011	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21259.273	Duty cycle set to: 8.1824% (active=1636480)
+21259.466	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21259.535	Duty cycle set to: 8.166666666666666% (active=1633333)
+21312.332	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21312.573	Duty cycle set to: 8.1824% (active=1636480)
+21312.736	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21312.781	Duty cycle set to: 8.166666666666666% (active=1633333)
+21365.783	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21366.094	Duty cycle set to: 8.1824% (active=1636480)
+21366.240	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21366.296	Duty cycle set to: 8.166666666666666% (active=1633333)
+21424.195	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21424.348	Duty cycle set to: 8.1824% (active=1636480)
+21424.468	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21424.507	Duty cycle set to: 8.166666666666666% (active=1633333)
+21478.186	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21478.438	Duty cycle set to: 8.1824% (active=1636480)
+21478.598	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21478.646	Duty cycle set to: 8.166666666666666% (active=1633333)
+21531.475	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21531.693	Duty cycle set to: 8.1824% (active=1636480)
+21531.857	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21531.910	Duty cycle set to: 8.166666666666666% (active=1633333)
+21585.220	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21585.441	Duty cycle set to: 8.1824% (active=1636480)
+21586.285	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21586.442	Duty cycle set to: 8.166666666666666% (active=1633333)
+21639.502	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21639.692	Duty cycle set to: 8.1824% (active=1636480)
+21639.841	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21639.890	Duty cycle set to: 8.166666666666666% (active=1633333)
+21694.133	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21694.584	Duty cycle set to: 8.1824% (active=1636480)
+21694.922	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21695.001	Duty cycle set to: 8.166666666666666% (active=1633333)
+21747.815	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21748.037	Duty cycle set to: 8.1824% (active=1636480)
+21748.196	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21748.247	Duty cycle set to: 8.166666666666666% (active=1633333)
+21800.912	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21801.134	Duty cycle set to: 8.1824% (active=1636480)
+21801.297	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21801.347	Duty cycle set to: 8.166666666666666% (active=1633333)
+21855.552	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21855.706	Duty cycle set to: 8.1824% (active=1636480)
+21856.551	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21856.607	Duty cycle set to: 8.166666666666666% (active=1633333)
+21910.485	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21910.651	Duty cycle set to: 8.1824% (active=1636480)
+21910.802	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21910.884	Duty cycle set to: 8.166666666666666% (active=1633333)
+21967.843	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+21968.003	Duty cycle set to: 8.1824% (active=1636480)
+21968.128	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+21968.171	Duty cycle set to: 8.166666666666666% (active=1633333)
+22021.040	Wrote '1636480' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+22021.224	Duty cycle set to: 8.1824% (active=1636480)
+22021.348	Wrote '1633333' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+22021.392	Duty cycle set to: 8.166666666666666% (active=1633333)
+22075.810	Wrote '1959999' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+22075.950	Duty cycle set to: 9.799999999999999% (active=1959999)
+22076.047	Wrote '1400000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+22076.089	Duty cycle set to: 7.0% (active=1400000)
+22106.284	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+22106.422	Duty cycle set to: 7.5% (active=1500000)
+22136.767	Wrote '1250000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+22136.838	Duty cycle set to: 6.25% (active=1250000)
+22913.765	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+22913.947	Duty cycle set to: 7.5% (active=1500000)
+22914.087	Wrote '0' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+22914.152	Duty cycle set to: 0.0% (active=0)
+22914.242	Wrote '0' to '/sys/class/pwm/pwmchip0/pwm0/enable'
+22914.309	PWM stopped
+22914.745	Wrote '0' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+22914.871	Duty cycle set to: 0.0% (active=0)
+22915.024	Wrote '0' to '/sys/class/pwm/pwmchip0/pwm1/enable'
+22915.155	PWM stopped

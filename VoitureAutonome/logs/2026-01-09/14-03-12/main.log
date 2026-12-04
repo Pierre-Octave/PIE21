@@ -1,0 +1,5 @@
+2026-01-09 14:03:12,821, MainLogger, INFO, [32m14:03:12 [34m[INFO][0m Config file backed up successfully.
+2026-01-09 14:03:12,856, MainLogger, INFO, [32m14:03:12 [34m[INFO][0m Camera initialization successful
+2026-01-09 14:03:12,856, MainLogger, INFO, [32m14:03:12 [34m[INFO][0m Starting camera debug visualization
+2026-01-09 14:03:33,582, MainLogger, INFO, [32m14:03:33 [34m[INFO][0m Switched to Manual mode
+2026-01-09 14:03:34,514, MainLogger, INFO, [32m14:03:34 [34m[INFO][0m Switched to Auto mode

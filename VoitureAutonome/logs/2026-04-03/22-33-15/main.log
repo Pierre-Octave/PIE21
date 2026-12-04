@@ -1,0 +1,2 @@
+2026-04-03 22:33:15 | [32mINFO    [0m | root                 | _setup_root_logger | Logging initialized. Session directory: logs/2026-04-03/22-33-15
+2026-04-03 22:33:15 | [32mINFO    [0m | root                 | backup_config   | Configuration backed up to logs/2026-04-03/22-33-15/config.json

@@ -1,0 +1,15 @@
+107.909	Steering PWM initialized and set to neutral (7.5%)
+108.078	Steering angle set to 0.0° => duty cycle: 6.8%
+1108.383	Steering angle set to 10.0° => duty cycle: 7.8%
+3108.702	Steering angle set to 20.0° => duty cycle: 8.799999999999999%
+4609.058	Steering angle set to 30.0° => duty cycle: 9.799999999999999%
+5609.473	Steering angle set to 0.0° => duty cycle: 6.8%
+7609.900	Steering angle set to -10.0° => duty cycle: 5.8%
+9610.373	Steering angle set to -20.0° => duty cycle: 4.8%
+11110.853	Steering angle set to -30.0° => duty cycle: 3.8000000000000003%
+12111.287	Steering angle set to 0.0° => duty cycle: 6.8%
+14111.720	Steering angle set to 25.0° => duty cycle: 9.3%
+15112.133	Steering angle set to -25.0° => duty cycle: 4.3%
+16112.586	Steering angle set to 15.0° => duty cycle: 8.299999999999999%
+17113.009	Steering angle set to -15.0° => duty cycle: 5.3%
+18113.409	Steering angle set to 0.0° => duty cycle: 6.8%

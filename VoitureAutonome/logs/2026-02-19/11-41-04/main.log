@@ -1,0 +1,3 @@
+2026-02-19 11:41:04 | [32mINFO    [0m | root                 | _setup_root_logger | Logging initialized. Session directory: logs/2026-02-19/11-41-04
+2026-02-19 11:41:04 | [32mINFO    [0m | root                 | backup_config   | Configuration backed up to logs/2026-02-19/11-41-04/config.json
+2026-02-19 11:41:04 | [32mINFO    [0m | root                 | main            | Stopping all interfaces.

@@ -1,0 +1,24 @@
+1398.535	Found PWM chip: /sys/class/pwm/pwmchip0
+1398.860	Wrote '20000000' to '/sys/class/pwm/pwmchip0/pwm1/period'
+1398.972	PWM initialized on /sys/class/pwm/pwmchip0/pwm1 with frequency 50.0 Hz
+1399.083	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+1399.146	Duty cycle set to: 7.5% (active=1500000)
+1399.196	Wrote '1' to '/sys/class/pwm/pwmchip0/pwm1/enable'
+1399.258	PWM started with duty cycle: 7.5%
+1399.753	Found PWM chip: /sys/class/pwm/pwmchip0
+1399.862	Wrote '20000000' to '/sys/class/pwm/pwmchip0/pwm0/period'
+1399.905	PWM initialized on /sys/class/pwm/pwmchip0/pwm0 with frequency 50.0 Hz
+1399.957	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+1400.003	Duty cycle set to: 7.5% (active=1500000)
+1400.042	Wrote '1' to '/sys/class/pwm/pwmchip0/pwm0/enable'
+1400.100	PWM started with duty cycle: 7.5%
+121583.485	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+121583.614	Duty cycle set to: 7.5% (active=1500000)
+121583.683	Wrote '0' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+121583.729	Duty cycle set to: 0.0% (active=0)
+121583.773	Wrote '0' to '/sys/class/pwm/pwmchip0/pwm0/enable'
+121583.814	PWM stopped
+121583.984	Wrote '0' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+121584.032	Duty cycle set to: 0.0% (active=0)
+121584.079	Wrote '0' to '/sys/class/pwm/pwmchip0/pwm1/enable'
+121584.121	PWM stopped

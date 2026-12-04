@@ -1,0 +1,4 @@
+2026-02-19 14:25:06 | [32mINFO    [0m | root                 | _setup_root_logger | Logging initialized. Session directory: logs/2026-02-19/14-25-06
+2026-02-19 14:25:06 | [32mINFO    [0m | root                 | backup_config   | Configuration backed up to logs/2026-02-19/14-25-06/config.json
+2026-02-19 14:25:06 | [32mINFO    [0m | LidarRecorder        | info            | [LidarRecorder] LidarDataRecorder iniciado → logs/lidar_data/lidar_2026-02-19_14-25-06.csv
+2026-02-19 14:25:07 | [32mINFO    [0m | LidarRecorder        | info            | [LidarRecorder] LidarDataRecorder close — 0 recorded at logs/lidar_data/lidar_2026-02-19_14-25-06.csv

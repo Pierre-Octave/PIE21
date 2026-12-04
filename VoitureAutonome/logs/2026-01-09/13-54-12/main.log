@@ -1,0 +1,4 @@
+2026-01-09 13:54:12,768, MainLogger, INFO, [32m13:54:12 [34m[INFO][0m Config file backed up successfully.
+1374.522	Starting main program interfaces.
+2026-01-09 13:54:12,828, MainLogger, INFO, [32m13:54:12 [34m[INFO][0m [Lidar] LIDAR started.
+2026-01-09 13:54:12,832, MainLogger, INFO, [32m13:54:12 [34m[INFO][0m Camera initialization successful

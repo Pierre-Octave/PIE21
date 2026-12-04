@@ -1,0 +1,42 @@
+2026-02-19 14:56:56 | [32mINFO    [0m | root                 | _setup_root_logger | Logging initialized. Session directory: logs/2026-02-19/14-56-56
+2026-02-19 14:56:56 | [32mINFO    [0m | root                 | backup_config   | Configuration backed up to logs/2026-02-19/14-56-56/config.json
+2026-02-19 14:56:56 | [32mINFO    [0m | LidarRecorder        | info            | [LidarRecorder] LidarDataRecorder iniciado → logs/lidar_data/lidar_2026-02-19_14-56-56.csv
+2026-02-19 14:56:56 | DEBUG    | PWM                  | _find_pwm_chip  | Found PWM chip: /sys/class/pwm/pwmchip0
+2026-02-19 14:56:56 | DEBUG    | PWM                  | echo            | Wrote '1' to '/sys/class/pwm/pwmchip0/export'
+2026-02-19 14:56:56 | [31mERROR   [0m | PWM                  | echo            | Permission denied: /sys/class/pwm/pwmchip0/pwm1/period
+2026-02-19 14:56:56 | [33mWARNING [0m | PWM                  | _setup_period   | Permission error (1/5), retrying...
+2026-02-19 14:56:56 | DEBUG    | PWM                  | echo            | Wrote '20000000' to '/sys/class/pwm/pwmchip0/pwm1/period'
+2026-02-19 14:56:56 | [32mINFO    [0m | PWM                  | __init__        | PWM initialized on /sys/class/pwm/pwmchip0/pwm1 with frequency 50.0 Hz
+2026-02-19 14:56:56 | DEBUG    | PWM                  | echo            | Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+2026-02-19 14:56:56 | DEBUG    | PWM                  | set_duty_cycle  | Duty cycle set to: 7.5% (active=1500000)
+2026-02-19 14:56:56 | DEBUG    | PWM                  | echo            | Wrote '1' to '/sys/class/pwm/pwmchip0/pwm1/enable'
+2026-02-19 14:56:56 | [32mINFO    [0m | PWM                  | start           | PWM started with duty cycle: 7.5%
+2026-02-19 14:56:56 | [32mINFO    [0m | RealSteer            | __init__        | Steering PWM initialized and set to neutral (7.5%)
+2026-02-19 14:56:56 | DEBUG    | PWM                  | _find_pwm_chip  | Found PWM chip: /sys/class/pwm/pwmchip0
+2026-02-19 14:56:56 | DEBUG    | PWM                  | echo            | Wrote '0' to '/sys/class/pwm/pwmchip0/export'
+2026-02-19 14:56:56 | [31mERROR   [0m | PWM                  | echo            | Permission denied: /sys/class/pwm/pwmchip0/pwm0/period
+2026-02-19 14:56:56 | [33mWARNING [0m | PWM                  | _setup_period   | Permission error (1/5), retrying...
+2026-02-19 14:56:56 | DEBUG    | PWM                  | echo            | Wrote '20000000' to '/sys/class/pwm/pwmchip0/pwm0/period'
+2026-02-19 14:56:56 | [32mINFO    [0m | PWM                  | __init__        | PWM initialized on /sys/class/pwm/pwmchip0/pwm0 with frequency 50.0 Hz
+2026-02-19 14:56:56 | DEBUG    | PWM                  | echo            | Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+2026-02-19 14:56:56 | DEBUG    | PWM                  | set_duty_cycle  | Duty cycle set to: 7.5% (active=1500000)
+2026-02-19 14:56:56 | DEBUG    | PWM                  | echo            | Wrote '1' to '/sys/class/pwm/pwmchip0/pwm0/enable'
+2026-02-19 14:56:56 | [32mINFO    [0m | PWM                  | start           | PWM started with duty cycle: 7.5%
+2026-02-19 14:56:56 | [32mINFO    [0m | RealMotor            | __init__        | Motor PWM initialized and set to neutral (7.5%)
+2026-02-19 14:56:56 | [32mINFO    [0m | picamera2.picamera2  | _initialize_camera | Initialization successful.
+2026-02-19 14:56:56 | [32mINFO    [0m | picamera2.picamera2  | _open_camera    | Camera now open.
+2026-02-19 14:56:56 | DEBUG    | picamera2.picamera2  | __init__        | <libcamera._libcamera.CameraManager object at 0x7ffeb3b6bef0>
+2026-02-19 14:56:56 | DEBUG    | picamera2.picamera2  | configure_      | Requesting configuration: {'use_case': 'preview', 'transform': <libcamera.Transform 'identity'>, 'colour_space': <libcamera.ColorSpace 'sYCC'>, 'buffer_count': 4, 'queue': True, 'main': {'format': 'XBGR8888', 'size': (160, 120), 'preserve_ar': True, 'stride': 640, 'framesize': 76800}, 'lores': {'format': 'YUV420', 'size': (160, 120), 'preserve_ar': False, 'stride': 256, 'framesize': 46080}, 'raw': {'format': 'BGGR_PISP_COMP1', 'size': (640, 480), 'stride': 640, 'framesize': 307200}, 'controls': {'NoiseReductionMode': <NoiseReductionModeEnum.Minimal: 3>, 'FrameDurationLimits': (100, 83333)}, 'sensor': {'bit_depth': 10, 'output_size': (640, 480)}, 'display': 'main', 'encode': 'main'}
+2026-02-19 14:56:56 | [32mINFO    [0m | picamera2.picamera2  | configure_      | Camera configuration has been adjusted!
+2026-02-19 14:56:56 | [32mINFO    [0m | picamera2.picamera2  | configure_      | Configuration successful!
+2026-02-19 14:56:56 | DEBUG    | picamera2.picamera2  | configure_      | Final configuration: {'use_case': 'preview', 'transform': <libcamera.Transform 'identity'>, 'colour_space': <libcamera.ColorSpace 'sYCC'>, 'buffer_count': 4, 'queue': True, 'main': {'format': 'XBGR8888', 'size': (160, 120), 'preserve_ar': True, 'stride': 640, 'framesize': 76800}, 'lores': {'format': 'YUV420', 'size': (160, 120), 'preserve_ar': False, 'stride': 256, 'framesize': 46080}, 'raw': {'format': 'BGGR_PISP_COMP1', 'size': (640, 480), 'stride': 640, 'framesize': 307200}, 'controls': {'NoiseReductionMode': <NoiseReductionModeEnum.Minimal: 3>, 'FrameDurationLimits': (100, 83333)}, 'sensor': {'bit_depth': 10, 'output_size': (640, 480)}, 'display': 'main', 'encode': 'main'}
+2026-02-19 14:56:56 | DEBUG    | picamera2.picamera2  | configure_      | Streams: {'main': <libcamera._libcamera.Stream object at 0x7ffeb3b8ef70>, 'lores': <libcamera._libcamera.Stream object at 0x7ffecbb60870>, 'raw': <libcamera._libcamera.Stream object at 0x7ffecbb608f0>}
+2026-02-19 14:56:56 | DEBUG    | picamera2            | allocate        | Allocated 4 buffers for stream 0 with fds [47, 50, 53, 56]
+2026-02-19 14:56:56 | DEBUG    | picamera2            | allocate        | Allocated 4 buffers for stream 1 with fds [59, 62, 65, 68]
+2026-02-19 14:56:56 | DEBUG    | picamera2            | allocate        | Allocated 4 buffers for stream 2 with fds [71, 74, 77, 80]
+2026-02-19 14:56:56 | [32mINFO    [0m | picamera2.picamera2  | start_          | Camera started
+2026-02-19 14:56:56 | [32mINFO    [0m | MainLogger           | logConsole      | [32m14:56:56 [34m[INFO][0m Camera initialization successful
+2026-02-19 14:57:12 | [32mINFO    [0m | LidarRecorder        | info            | [LidarRecorder] LidarDataRecorder close — 158 recorded at logs/lidar_data/lidar_2026-02-19_14-56-56.csv
+2026-02-19 14:57:12 | [32mINFO    [0m | picamera2.picamera2  | stop_           | Camera stopped
+2026-02-19 14:57:12 | [32mINFO    [0m | picamera2.picamera2  | close           | Camera closed successfully.
+2026-02-19 14:57:12 | DEBUG    | picamera2.picamera2  | __del__         | Resources now free: <picamera2.picamera2.Picamera2 object at 0x7ffeb45a6a50>

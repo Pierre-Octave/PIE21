@@ -1,0 +1,20 @@
+4269.699	Found PWM chip: /sys/class/pwm/pwmchip0
+4270.026	Wrote '1' to '/sys/class/pwm/pwmchip0/export'
+4270.291	Permission denied: /sys/class/pwm/pwmchip0/pwm1/period
+4270.347	Permission error (1/5), retrying...
+4370.628	Wrote '20000000' to '/sys/class/pwm/pwmchip0/pwm1/period'
+4370.858	PWM initialized on /sys/class/pwm/pwmchip0/pwm1 with frequency 50.0 Hz
+4371.011	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm1/duty_cycle'
+4371.113	Duty cycle set to: 7.5% (active=1500000)
+4371.225	Wrote '1' to '/sys/class/pwm/pwmchip0/pwm1/enable'
+4371.358	PWM started with duty cycle: 7.5%
+4372.092	Found PWM chip: /sys/class/pwm/pwmchip0
+4372.270	Wrote '0' to '/sys/class/pwm/pwmchip0/export'
+4372.662	Permission denied: /sys/class/pwm/pwmchip0/pwm0/period
+4372.766	Permission error (1/5), retrying...
+4472.972	Wrote '20000000' to '/sys/class/pwm/pwmchip0/pwm0/period'
+4473.124	PWM initialized on /sys/class/pwm/pwmchip0/pwm0 with frequency 50.0 Hz
+4475.872	Wrote '1500000' to '/sys/class/pwm/pwmchip0/pwm0/duty_cycle'
+4475.924	Duty cycle set to: 7.5% (active=1500000)
+4475.965	Wrote '1' to '/sys/class/pwm/pwmchip0/pwm0/enable'
+4476.022	PWM started with duty cycle: 7.5%

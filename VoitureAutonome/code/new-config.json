@@ -1,0 +1,141 @@
+{
+    "GENERAL": {
+        "car_name": "RoboCar",
+        "enable_logging": true,
+        "log_level": "INFO",
+        "enable_visualization": true
+    },
+    "LIDAR": {
+        "baudrate": 256000,
+        "heading_offset_deg": -90,
+        "point_timeout_ms": 1000,
+        "fov_filter": 180,
+        "field_of_view_deg": 180,
+        "convolution_size": 71,
+        "lecture_max_distance": 5.0,
+        "port": "/dev/ttyUSB0"
+    },
+    "SERIAL": {
+        "port": "/dev/ttyACM0",
+        "baudrate": 115200
+    },
+    "CAMERA": {
+        "left_wall_color": "GREEN",
+        "right_wall_color": "RED",
+        "TRACK_DIRECTION": 0,
+        "width": 160,
+        "height": 120,
+        "rotation": 180,
+        "offcenter": 0.2,
+        "min_detection_ratio": 12.0,
+        "reverse_color_threshold": 0.1,
+        "red_brighter_hsv_lower": [
+            0,
+            100,
+            100
+        ],
+        "red_brighter_hsv_upper": [
+            10,
+            255,
+            255
+        ],
+        "red_darker_hsv_lower": [
+            160,
+            100,
+            100
+        ],
+        "red_darker_hsv_upper": [
+            180,
+            255,
+            255
+        ],
+        "green_hsv_lower": [
+            30,
+            50,
+            50
+        ],
+        "green_hsv_upper": [
+            80,
+            255,
+            255
+        ]
+    },
+    "STEERING": {
+        "limit": 18.0,
+        "dc_min": 5.0,
+        "dc_max": 8.6,
+        "channel": 1,
+        "frequency": 50.0
+    },
+    "MOTOR": {
+        "dc_min": 5.0,
+        "dc_max": 10.0,
+        "channel": 0,
+        "frequency": 50.0,
+        "neutral_dc": 7.5,
+        "ticks_to_meter": 213
+    },
+    "NAVIGATION": {
+        "avoid_corner_max_angle": 30,
+        "avoid_corner_min_distance": 2.5,
+        "avoid_corner_scale_factor": 1.2,
+        "hitbox_h1": 0.11,
+        "hitbox_h2": 0.31,
+        "hitbox_w": 0.11,
+        "aggressiveness": 1.3,
+        "aperture_angle": 20,
+        "min_length": 0.28,
+        "max_length": 0.38,
+        "min_points_to_trigger": 8,
+        "reverse_check_counter": 8,
+        "pwm_reverse": 7.0
+    },
+    "SAFETY": {
+        "minimum_front_distance": 0.15,
+        "back_distance": 15.0,
+        "wheel_stopped_threshold": 0.02,
+        "collision_time_threshold": 0.5,
+        "stop_distance": 0.3,
+        "slow_distance": 0.8
+    },
+    "VISUALIZATION": {
+        "enable_live_plot": true,
+        "enable_algorithm_view": true,
+        "plot_update_rate": 0.05
+    },
+    "VISION": {
+        "enable": true,
+        "conf_threshold": 0.25,
+        "camera_fov": 120.0,
+        "stop_distance": 0.25,
+        "slow_distance": 0.6,
+        "every_n_frames": 3,
+        "use_ncnn": true,
+        "model_path": null
+    },
+    "NOM_VOITURE": "Voiture-Couleur",
+    "LIDAR_BAUDRATE": 256000,
+    "LIDAR_HEADING_OFFSET_DEG": -89,
+    "LIDAR_POINT_TIMEOUT_MS": 1000,
+    "LIDAR_FOV_FILTER": 180,
+    "FIELD_OF_VIEW_DEG": 180,
+    "CONVOLUTION_SIZE": 45,
+    "AVOID_CORNER_MAX_ANGLE": 8,
+    "AVOID_CORNER_MIN_DISTANCE": 2.5,
+    "AVOID_CORNER_SCALE_FACTOR": 1.2,
+    "STEERING_LIMIT": 18.0,
+    "DC_STEER_MIN": 5.0,
+    "DC_STEER_MAX": 8.6,
+    "TICKS_TO_METER": 213,
+    "APERTURE_ANGLE": 20,
+    "ESC_DC_MIN": 5,
+    "ESC_DC_MAX": 10,
+    "AGGRESSIVENESS": 0.8,
+    "HITBOX_H1": 0.11,
+    "HITBOX_H2": 0.31,
+    "HITBOX_W": 0.11,
+    "MIN_LENGTH": 0.28,
+    "MAX_LENGTH": 0.38,
+    "MIN_POINTS_TO_TRIGGER": 8,
+    "REVERSE_CHECK_COUNTER": 8
+}
