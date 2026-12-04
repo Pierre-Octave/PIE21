@@ -1,0 +1,6 @@
+.vscode
+*/venv/
+config.json
+*/imagens_reverso/
+**/__pycache__/
+.venv/
